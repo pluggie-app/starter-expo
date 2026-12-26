@@ -1,9 +1,9 @@
 {
   "expo": {
-    "name": "{{name}}",
-    "slug": "{{name}}",
+    "name": "starter-expo",
+    "slug": "starter-expo",
     "version": "0.1.0",
-    "scheme": "{{name}}",
+    "scheme": "starter-expo",
     "orientation": "portrait",
     "userInterfaceStyle": "automatic",
     "plugins": ["expo-router", "expo-secure-store"],

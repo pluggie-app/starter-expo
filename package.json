@@ -1,8 +1,9 @@
 {
-  "name": "{{name}}",
+  "name": "starter-expo",
   "version": "0.1.0",
   "private": true,
   "description": "An Expo (React Native) app on Pluggie: Expo Router, sign-in and a live list, with the session in the device's secure store.",
+  "license": "MIT",
   "main": "expo-router/entry",
   "scripts": {
     "start": "expo start",
@@ -11,11 +12,12 @@
     "web": "expo start --web",
     "build": "expo export --platform web",
     "typecheck": "tsc --noEmit",
-    "test": "vitest run"
+    "test": "vitest run",
+    "check": "npm run typecheck && npm test && npm run build"
   },
   "dependencies": {
     "@expo/metro-runtime": "~58.0.17",
-    "@pluggie/sdk": "^0.1.0",
+    "@pluggie/sdk": "https://github.com/pluggie-app/pluggie-sdk-js/releases/download/v0.1.0/pluggie-sdk-0.1.0.tgz",
     "expo": "~58.0.26",
     "expo-constants": "~58.0.16",
     "expo-linking": "~58.0.17",
